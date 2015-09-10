@@ -1,22 +1,7 @@
-```
-$ git clone https://jordan_cere@bitbucket.org/jordan_cere/telemetryapi.git/wiki
-```
-
-## Syntax highlighting
-
-You can highlight snippets of text (we use the excellent [Pygments][] library).
-
-[Pygments]: http://pygments.org/
-
 Here's the initial python code I tried, using a recipe I got from here:
 
-http://www.raspberrypi-spy.co.uk/2013/10/analogue-sensors-on-the-raspberry-pi-using-an-mcp3008/
+[Analogue sensors on the Raspberry Pi using an MCP3008](http://www.raspberrypi-spy.co.uk/2013/10/analogue-sensors-on-the-raspberry-pi-using-an-mcp3008/)
 
-```
-#!python
-
-#!/usr/bin/python
- 
 import spidev
 import time
 import os
@@ -84,5 +69,5 @@ while True:
  
   # Wait before repeating loop
   time.sleep(delay)
-```
+
 
